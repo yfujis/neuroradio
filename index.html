@@ -6,7 +6,7 @@ summary: 神経科学者による日本語Podcast。最新回、エピソード�
 {% assign latest = site.posts | first %}
 <main id="main">
   <div id="top"></div>
-  <section class="about-section" id="about" aria-label="About">
+  <section class="about-section" id="about" aria-labelledby="about-title">
     <div class="about-art">
       <img
         src="{{ '/assets/neuroradio-cover-720.webp' | relative_url }}"
@@ -14,13 +14,16 @@ summary: 神経科学者による日本語Podcast。最新回、エピソード�
                 {{ '/assets/neuroradio-cover-540.webp' | relative_url }} 540w,
                 {{ '/assets/neuroradio-cover-720.webp' | relative_url }} 720w,
                 {{ '/assets/neuroradio-cover-942.webp' | relative_url }} 942w"
-        sizes="(max-width: 860px) 180px, 240px"
+        sizes="(max-width: 860px) 88px, 176px"
         width="720"
         height="715"
         alt="NeuroRadioのカバーアート">
     </div>
-    <div class="about-grid">
+    <div class="about-heading">
       <p class="eyebrow">About</p>
+      <h1 id="about-title">神経科学者が語る、論文と研究生活のポッドキャスト</h1>
+    </div>
+    <div class="about-grid">
       <p>NeuroRadioは神経科学者の<a href="https://twitter.com/KentaM_Hagihara">KentaM_Hagihara</a>、<a href="https://twitter.com/tak_miyawaki">tak_miyawaki</a>、<a href="https://twitter.com/yfujishima_">yfujishima_</a> が神経科学の新着論文、研究業界、海外での研究生活等、様々な話題を語るPodcast。以前は大西洋を、現在は太平洋やアメリカ大陸を越えて収録しています。</p>
       <p>新着情報はtwitterアカウント:<a href="https://twitter.com/NeuroRadio_">@NeuroRadio_</a> のフォローをお願いします。</p>
       <p>感想やコメント、質問、とりあげて欲しいトピック・論文などはtwitterハッシュタグ <a href="https://twitter.com/hashtag/NeuroRadio">#NeuroRadio</a> で、お便りは<a href="{{ '/otayori/' | relative_url }}">こちら</a>、メールは neuroradio.tokyoあっとgmail.com までお気軽に。</p>
