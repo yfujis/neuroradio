@@ -1,3 +1,11 @@
+document.querySelectorAll("a[href]:not([target]):not([download])").forEach(function (link) {
+  if ((link.protocol === "https:" || link.protocol === "http:") &&
+      link.hostname !== window.location.hostname) {
+    link.target = "_blank";
+    link.relList.add("noopener");
+  }
+});
+
 (function () {
   const navToggle = document.querySelector(".nav-toggle");
   const navLinks = document.querySelector("#nav-links");
