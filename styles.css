@@ -271,17 +271,10 @@ h3 {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  display: grid;
-  grid-template-columns: minmax(240px, 360px) minmax(0, 1fr);
   overflow: hidden;
 }
 
-.latest-art {
-  align-self: center;
-  background: var(--panel);
-}
-
-.latest-art img {
+.about-art img {
   display: block;
   height: auto;
   width: 100%;
@@ -334,8 +327,7 @@ h3 {
   border-bottom: 7px solid transparent;
 }
 
-.subscribe-section,
-.about-section {
+.subscribe-section {
   border-top: 1px solid var(--line);
   display: grid;
   grid-template-columns: .85fr 1.15fr;
@@ -343,7 +335,7 @@ h3 {
 }
 
 .subscribe-section p,
-.about-grid p,
+.about-grid p:not(.eyebrow),
 .site-footer p {
   color: var(--muted);
 }
@@ -366,6 +358,15 @@ h3 {
   border-style: dashed;
   cursor: not-allowed;
   transform: none;
+}
+
+.about-section {
+  display: grid;
+  grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+  align-items: start;
+  gap: 36px;
+  padding-top: 40px;
+  padding-bottom: 0;
 }
 
 .about-grid {
@@ -1348,8 +1349,12 @@ h3 {
     grid-template-columns: 1fr;
   }
 
-  .latest-card {
-    grid-template-columns: 1fr;
+  .about-section {
+    gap: 20px;
+  }
+
+  .about-art {
+    max-width: 180px;
   }
 
   .episode-player-card img {
@@ -1376,7 +1381,6 @@ h3 {
 
   .hero,
   .subscribe-section,
-  .about-section,
   .episodes-section {
     padding-top: 48px;
     padding-bottom: 48px;
