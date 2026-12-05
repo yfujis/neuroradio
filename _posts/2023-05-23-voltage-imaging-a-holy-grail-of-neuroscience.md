@@ -1,5 +1,6 @@
 ---
 layout: episode
+plain_note_lists: true
 title: "#57 Voltage imaging: a “holy grail” of neuroscience"
 episode_number: "57"
 date: 2023-05-23
