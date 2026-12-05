@@ -163,6 +163,15 @@ module NeuroRadio
           next
         end
 
+        if (heading = line.match(/\A(\#{3,5})\s+(.+?)(?:\s+\{:#([^\s{}]+)\})?\z/))
+          flush.call
+          level = heading[1].length
+          title = inline_markdown_to_html(heading[2], baseurl)
+          id = heading[3] ? %( id="#{CGI.escapeHTML(heading[3])}") : ""
+          blocks << "<h#{level}#{id}>#{title}</h#{level}>"
+          next
+        end
+
         if line.start_with?("<figure")
           flush.call
           html_block << line

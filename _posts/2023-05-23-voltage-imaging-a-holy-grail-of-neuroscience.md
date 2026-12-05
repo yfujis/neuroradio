@@ -32,19 +32,21 @@ TRIOで[LC](https://www.nature.com/articles/nature14600)とか[VTA](https://www.
 Expansionと免染でシナプス見る、例えば[コレ](https://www.nature.com/articles/s41551-022-00912-3)
 [Jack](https://alleninstitute.org/person/jack-waters/)
 
-目次
-[イントロダクション](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)
-[Genetically Encoded Voltage Indicator (GEVI)](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#Genetically_Encoded_Voltage_Indicator_GEVI)[１．Voltage sensitive phosphataseのVSDを使った系列](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#%EF%BC%91%EF%BC%8EVoltage_sensitive_phosphatase%E3%81%AEVSD%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%B3%BB%E5%88%97)[1-1: VSDの末端に２つの蛍光タンパク質をつけてFRETするタイプ](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#1-1_VSD%E3%81%AE%E6%9C%AB%E7%AB%AF%E3%81%AB%EF%BC%92%E3%81%A4%E3%81%AE%E8%9B%8D%E5%85%89%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6FRET%E3%81%99%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97)
-[1-2: VSDのC末に蛍光タンパク質を入れるタイプ（特にpHluorine改変体）](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#1-2_VSD%E3%81%AEC%E6%9C%AB%E3%81%AB%E8%9B%8D%E5%85%89%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA%E3%82%92%E5%85%A5%E3%82%8C%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97%EF%BC%88%E7%89%B9%E3%81%ABpHluorine%E6%94%B9%E5%A4%89%E4%BD%93%EF%BC%89)
-[1-3: VSDの細胞外ループにcpGFPを挿入するタイプ](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#1-3_VSD%E3%81%AE%E7%B4%B0%E8%83%9E%E5%A4%96%E3%83%AB%E3%83%BC%E3%83%97%E3%81%ABcpGFP%E3%82%92%E6%8C%BF%E5%85%A5%E3%81%99%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97)
+### 目次
 
-[2. ロドプシン系列](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#_2_%E3%83%AD%E3%83%89%E3%83%97%E3%82%B7%E3%83%B3%E7%B3%BB%E5%88%97)[2-1: ロドプシンそのものの蛍光を見るタイプ](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#2-1_%E3%83%AD%E3%83%89%E3%83%97%E3%82%B7%E3%83%B3%E3%81%9D%E3%81%AE%E3%82%82%E3%81%AE%E3%81%AE%E8%9B%8D%E5%85%89%E3%82%92%E8%A6%8B%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97)
-[2-2: ロドプシンC末に蛍光タンパク質/色素を融合してFRETするタイプ](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#2-2_%E3%83%AD%E3%83%89%E3%83%97%E3%82%B7%E3%83%B3C%E6%9C%AB%E3%81%AB%E8%9B%8D%E5%85%89%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA%E8%89%B2%E7%B4%A0%E3%82%92%E8%9E%8D%E5%90%88%E3%81%97%E3%81%A6FRET%E3%81%99%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97)
+[イントロダクション](#%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)
+[Genetically Encoded Voltage Indicator (GEVI)](#Genetically_Encoded_Voltage_Indicator_GEVI)
+[１．Voltage sensitive phosphataseのVSDを使った系列](#%EF%BC%91%EF%BC%8EVoltage_sensitive_phosphatase%E3%81%AEVSD%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%B3%BB%E5%88%97)
+[1-1: VSDの末端に２つの蛍光タンパク質をつけてFRETするタイプ](#1-1_VSD%E3%81%AE%E6%9C%AB%E7%AB%AF%E3%81%AB%EF%BC%92%E3%81%A4%E3%81%AE%E8%9B%8D%E5%85%89%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6FRET%E3%81%99%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97)
+[1-2: VSDのC末に蛍光タンパク質を入れるタイプ（特にpHluorine改変体）](#1-2_VSD%E3%81%AEC%E6%9C%AB%E3%81%AB%E8%9B%8D%E5%85%89%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA%E3%82%92%E5%85%A5%E3%82%8C%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97%EF%BC%88%E7%89%B9%E3%81%ABpHluorine%E6%94%B9%E5%A4%89%E4%BD%93%EF%BC%89)
+[1-3: VSDの細胞外ループにcpGFPを挿入するタイプ](#1-3_VSD%E3%81%AE%E7%B4%B0%E8%83%9E%E5%A4%96%E3%83%AB%E3%83%BC%E3%83%97%E3%81%ABcpGFP%E3%82%92%E6%8C%BF%E5%85%A5%E3%81%99%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97)
+[2. ロドプシン系列](#_2_%E3%83%AD%E3%83%89%E3%83%97%E3%82%B7%E3%83%B3%E7%B3%BB%E5%88%97)
+[2-1: ロドプシンそのものの蛍光を見るタイプ](#2-1_%E3%83%AD%E3%83%89%E3%83%97%E3%82%B7%E3%83%B3%E3%81%9D%E3%81%AE%E3%82%82%E3%81%AE%E3%81%AE%E8%9B%8D%E5%85%89%E3%82%92%E8%A6%8B%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97)
+[2-2: ロドプシンC末に蛍光タンパク質/色素を融合してFRETするタイプ](#2-2_%E3%83%AD%E3%83%89%E3%83%97%E3%82%B7%E3%83%B3C%E6%9C%AB%E3%81%AB%E8%9B%8D%E5%85%89%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA%E8%89%B2%E7%B4%A0%E3%82%92%E8%9E%8D%E5%90%88%E3%81%97%E3%81%A6FRET%E3%81%99%E3%82%8B%E3%82%BF%E3%82%A4%E3%83%97)
+[顕微鏡パート](#%E9%A1%95%E5%BE%AE%E9%8F%A1%E3%83%91%E3%83%BC%E3%83%88)
+[Denoisingパート](#Denoising%E3%83%91%E3%83%BC%E3%83%88)
 
-[顕微鏡パート](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#%E9%A1%95%E5%BE%AE%E9%8F%A1%E3%83%91%E3%83%BC%E3%83%88)
-[Denoisingパート](/2023/05/23/57-voltage-imaging-a-holy-grail-of-neuroscience/#Denoising%E3%83%91%E3%83%BC%E3%83%88)
-
-イントロダクション
+### イントロダクション {:#イントロダクション}
 
 題材とした論文：[High-speed low-light in vivo two-photon voltage imaging of large neuronal populations](https://www.nature.com/articles/s41592-023-01820-3)
 [Vincent Pieribone](https://medicine.yale.edu/profile/vincent-pieribone/?tab=research)
@@ -56,13 +58,13 @@ Larry Cohenラボ 、[電位センサー開発の歴史](https://medicine.yale.e
 1973年には[Merocyanine 540 が電位感受性の蛍光色素として働くことを報告](https://www.nature.com/articles/newbio241159a0)
 [giant axonだけではなくてindividual cellの活動をレポートできる](https://www.nature.com/articles/246508a0)
 
-Genetically Encoded Voltage Indicator (GEVI)
+### Genetically Encoded Voltage Indicator (GEVI) {:#Genetically_Encoded_Voltage_Indicator_GEVI}
 
 黎明期のプローブ：
 
-[FlaSh (Siegel and Isacoff 1997)](https://www.sciencedirect.com/science/article/pii/S0896627300809551) チャネル活性を無くしたShakerのC末に蛍光たんぱく質付加[](https://www.sciencedirect.com/science/article/pii/S0896627300809551)
-[SPARC (Ataka and Pieribone 2002)](https://www.sciencedirect.com/science/article/pii/S0006349502754155?via%3Dihub) 骨格筋NaチャネルのリンカーにGFPを入れる　（１stは[イシューから始めよ](https://www.eijipress.co.jp/book/book.php?epcode=2085%EF%BC%89)の安宅氏）
-[VSFP1 from Knopfelラボ (Sakai et al.)](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.0953-816x.2001.01617.x) truncated K+チャネルのC末にCFPとYFPをつけてFRET[](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.0953-816x.2001.01617.x)
+[FlaSh (Siegel and Isacoff 1997)](https://www.sciencedirect.com/science/article/pii/S0896627300809551) チャネル活性を無くしたShakerのC末に蛍光たんぱく質付加
+[SPARC (Ataka and Pieribone 2002)](https://www.sciencedirect.com/science/article/pii/S0006349502754155?via%3Dihub) 骨格筋NaチャネルのリンカーにGFPを入れる　（１stは[イシューから始めよ](https://www.eijipress.co.jp/book/book.php?epcode=2085)の安宅氏）
+[VSFP1 from Knopfelラボ (Sakai et al.)](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.0953-816x.2001.01617.x) truncated K+チャネルのC末にCFPとYFPをつけてFRET
 
 ただし、[黎明期プローブは膜上に移行しづらく使いにくい](https://www.sciencedirect.com/science/article/pii/S0165027006004808)という問題があり、使いづらかった。
 GEVI開発の難しい点は以下の通り（[St-Pierreによるレビュー](https://www.jneurosci.org/content/36/39/9977.long)を参照）：
@@ -79,19 +81,19 @@ SN比、Kinetics。特にKineticsは、活動電位の変化を正確に反映�
 細胞毒性があるか？例えばプローブが光依存的なイオンポンプ活性等を有していたら問題
 
 2005年に[岡村先生が報告したホヤ(Ci)由来の電位依存ホスファターゼ（VSP）](https://www.nature.com/articles/nature03650)の電位感受ドメイン（VSD）は、Traffickingが良く、これを用いたプローブが2007年から出てきた。また、2011年にはロドプシンが電位依存的に蛍光を変化させるタンパク質として使えることが報告された。2023年現在では、この２つの電位センシングモチーフが主に使われている。このメモでは、次の方針で現行プローブを整理する。方針その１：電位センシング と 蛍光の発し方 の原理別に分類。方針その２：state-of-the-art的プローブの各世代については、改良の狙い、変異アミノ酸（タンパク質のどういう機能に関連する位置か）も紹介する。
-１．Voltage sensitive phosphataseのVSDを使った系列
+#### １．Voltage sensitive phosphataseのVSDを使った系列 {:#１．Voltage_sensitive_phosphataseのVSDを使った系列}
 
 蛍光を生じる原理の違いは３つ。1-1: VSDの末端に２つの蛍光タンパク質をつけてFRETするタイプ、1-2: C末端に一つの蛍光タンパク質、特にpHluorineをつけるタイプ、1-3: cpGFPをリンカー領域に挟むというタイプ。
-1-1: VSDの末端に２つの蛍光タンパク質をつけてFRETするタイプ
+##### 1-1: VSDの末端に２つの蛍光タンパク質をつけてFRETするタイプ {:#1-1_VSDの末端に２つの蛍光タンパク質をつけてFRETするタイプ}
 
 最初期に出てきたもの。ただしSNがまだ弱く、kineticsも遅め（訂正：Butterfly型コンフィギュレーションではvivoでもシグナルが見えている）
 
 [VSFP2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000440)from Knöpfelラボ (2007, PLOS ONE) 。CiVSDのC末にCFPとYFP
-[Mermaid](https://www.nature.com/articles/nmeth.1235) from [宮脇ラボ](https://cfds.riken.jp/)＆[岡村ラボ](https://www.med.osaka-u.ac.jp/pub/phys2/okamura/) (Tsutsui et al., Nature Mthods, 2008)。海キノコから取ってきた蛍光タンパク質UKGとサンゴから取ってきた蛍光タンパク質 Kurabira-Orange (KO) のmonomeric体を作ってFRET
+[Mermaid](https://www.nature.com/articles/nmeth.1235) from [宮脇ラボ](https://cfds.riken.jp/)＆[岡村ラボ](https://www.med.osaka-u.ac.jp/pub/phys2/okamura/) (Tsutsui et al., Nature Methods, 2008)。海キノコから取ってきた蛍光タンパク質UKGとサンゴから取ってきた蛍光タンパク質 Kurabira-Orange (KO) のmonomeric体を作ってFRET
 [VSFP-Butterfly 1.2](https://journals.physiology.org/doi/full/10.1152/jn.00452.2012)from Knopfelラボ, 2012。CiVSDのN末とC末にmKate2とmCitrinを入れてFRET。KineticsとSN比改善。
 [Mermaid2と2β](https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/jphysiol.2013.257048) from [筒井ラボ](https://www.jaist.ac.jp/ms/labs/tsutsui/wordpress/)＆宮脇ラボ＆岡村ラボ, 2013。
 
-1-2: VSDのC末に蛍光タンパク質を入れるタイプ（特にpHluorine改変体）
+##### 1-2: VSDのC末に蛍光タンパク質を入れるタイプ（特にpHluorine改変体） {:#1-2_VSDのC末に蛍光タンパク質を入れるタイプ（特にpHluorine改変体）}
 
 VSDのC末に入れるタイプは、FRETもArcLightもキネティクスが遅い。しかしArcLightについては未だにGEVIの中で一番大きい蛍光強度変化を示す。
 
@@ -112,7 +114,7 @@ VSDのC末に入れるタイプは、FRETもArcLightもキネティクスが遅�
 
 [FlicR](https://www.jneurosci.org/content/36/8/2458.long) (Campbell, Lin, Pieriboneラボ, JN 2016) cpmApple(FlicR)をC末に入れている。赤い。これらのプローブは脱分極に対して正の方向に変化するが、HEKで比較した時にはMarinaの1/30程度の変化しか示していなさそう
 
-1-3: VSDの細胞外ループにcpGFPを挿入するタイプ
+##### 1-3: VSDの細胞外ループにcpGFPを挿入するタイプ {:#1-3_VSDの細胞外ループにcpGFPを挿入するタイプ}
 
 予備知識：
 
@@ -128,10 +130,10 @@ cpsfGFP-OPT：GFPにF99S, M153T, V163A + F64L, S65T + S30R, Y39N, N105T, Y145F, 
 [JEDI-2P](https://www.sciencedirect.com/science/article/pii/S0092867422009163)St-Pierreラボ、Cell 2022.  １光子イメージング時に性能改良に寄与する変異が２光子イメージング時では性能改良に寄与しないこともあることに着目し、最初から２光子を使ってスクリーニング。ASAP1と2sベース。21箇所（13箇所がVSD関連、8箇所がcpGFP関連）のアミノ酸をsaturation mutagenesis。まずASAP3と似たような発想で、リンカーの147番目の残基から、発色団とinteractionするhistidineまで（さっきは151だったがASAP2sベースなので152）を変異。発色団の脱プロトン化に関わるもう一つの残基に相当するT207も変異（cpGFPのT203）。加えて、これまでにASAPシリーズでターゲットにされていたhelix3とcpGFPのリンカーだけでなく、helix4とcpGFPのリンカーも変異。389, 390, 391, 393, 394, 397。ちなみに392までがsfcpGFP-OPT由来で、393からがVSD由来。397が WTのVSDのR153Qに相当。他には、helix4内の403,409,412,415、あと別のヘリックス内のD105, D127, N124。進化的に保存されている残基を狙ったとのこと。最終的に残った変異はASAP2sをベースにしてN124V, H152E, T207H, N391D, Q397H, R406K, Q415R。152と207は上述の通り発色団とinteractionする場所で、391と397がこれまでいじられてこなかったリンカー部位（ASAP1で有益と思われていたR397QがHに変わっている）。124と406はVSDでこれまでいじられてこなかったところ、そして2sで入れたR415Qが元に戻っている。パフォーマンスとしては、vitroで２光子で見た時にはASAP2, ASAP3より1.5倍明るく、ΔF/Fも2.5倍程度。vivoでマウスの脳活動が見えることを示している。ちなみに、二光子で見た時、ASAP3の感度や明るさはASAP2と殆ど変わらないらしい。
 [SpikeyGi1&2](https://www.nature.com/articles/s41592-023-01820-3) Pieriboneラボ, Nature Methods 2023. positiveな変化を示すことが目標。ASAP3 に２種類の改変を追加。①電位感受性ドメインの細胞外ループとcpGFPの接合部（と著者らは言っているが、cpGFPの残基で発色団とinteractionする位置のはず。あと、収録中Marinaの変異と似てないと言いましたが、前段階の検討で入れているASAP2fへのH150(151の間違い？)点変異はcpGFPがeGFPの配列だったとすると同じ箇所H148に相当する場所かもです…すみません）である151-152番目のアミノ酸の間に2アミノ酸の挿入をする形でsaturation mutagenesis。DSを入れたらpositive goingが強くなる（これがSpikeyGi）、②cpGFPのV170をIに置換したというもの（これがSpikeyGi2）。これによって感度が上昇。結果、vitroのスライスで見た時にdelta F/F0がASAP3と同等かそれ以上、kineticsはASAP3とriseは同等でdecayがちょっと遅い程度のパフォーマンスを、逆方向の変化で示す変異体ができた。スクリーニングはAdam Cohenラボの [Spontaneously Spiking HEK293 (NaV1.3とKiR2.1を入れたHEK)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0085221)で行っている（最新の、ドキシサイクリンでKirのエクスプレッションを制御するやつ＆CheRiffを発現させたやつ、では無い）。なお、HEKで見た時、矩形波の入力に対してのresponseはASAPでは矩形波っぽくなるがSpikeyGi達は最初に大きな変化が出た後に急激にdecayしているように見える（Fig. 1d）、ただしこれはHEKのCaダイナミクス特有のもので、ニューロンでは大丈夫らしい（Fig. 2b）。2Pでも使える（Fig 2）。evoked活動でestimateされるスパイク数はASAP3より多いため、SN比が高くなっていることが推測される。continuousなillumiationで見た時はASAP3と同程度のphotobleachingだが、intermittentなilluminationで見た時はphotobleachingが低減される（Fig. 6a、正直、意外と低減されないんだな…という印象）。なおV170はGFPでいう所のI167で、super folderにする過程で入れた変異が元に戻った形。
 
-2. ロドプシン系列
+#### 2. ロドプシン系列 {:#_2_ロドプシン系列}
 
 蛍光を生じる原理の違いは大きく分けて２つ。2-1: ロドプシンそのものの蛍光を見るタイプと、2-2: ロドプシンの末端に蛍光タンパク質、あるいは蛍光色素をトラップするタンパク質を結合して、ロドプシンとのFRETで観察するタイプ。
-2-1: ロドプシンそのものの蛍光を見るタイプ
+##### 2-1: ロドプシンそのものの蛍光を見るタイプ {:#2-1_ロドプシンそのものの蛍光を見るタイプ}
 
 予備知識：
 
@@ -148,7 +150,7 @@ DTDモチーフ：シッフ塩基からプロトンを受け取る細胞外側�
 [QuasAr6a,b](https://www.nature.com/articles/s41592-022-01743-5)Cohenラボ (Nature Methods 2023)。同じくエラープローンPCR。スパイクが出るHEKでスクリーニング。CheRiffと共にmEOS4aという光照射で緑から赤に変わる蛍光たんぱく質を共発現させ、良いvariantをマーキングしてFACSで釣る。見つかった変異を併せてみたが、３次元的に近いアミノ酸同士の両方に変異を入れると、膜移行に壊滅的な影響が出る事が多かった。そこで、タンパク質構造の情報を用いて遠く離れている箇所の変異を選んできた。明るくなる変異 (W42G, V124G, R237I, A238S) と、発現量が上がる変異(M85I, F98L, W148C) 。結果として、QuasAr6a (Archon1 + W42G/M85I/F98L/V124G/ W148C/A238S)とQuasAr6b (A238Sの代わりにR237I）が取れた。QuasAr6aはkineticsに優れ、QuasAr6bは明るい。また、Archon1はC末にTS-EGFP-ER2をつけていたが、これをQuasAr3で用いていたTS-Citrine-TS × 3-ER2に変更した。Sliceで見たところ、aとbはArchonに比べて数10%速くて数10%明るい。vivoでもQuasAr6の方がArchonよりSNRとkineticsが優れているというデータ。なおQuasAr3で入れていた点変異は消えた。
 
 オプシン型のものは２光子では励起できないという問題がある。 Archベースのプローブは頭うちになっている感。Archとかより他のロドプシンを探した方が良いか。例えば近年見つかった[ヘリオロドプシンなどもセンサー様の動きを示す](https://www.biorxiv.org/content/10.1101/2023.03.27.534354v1)らしい。２光子励起ができるようなやつもひょっとしたらいるかも？
-2-2: ロドプシンC末に蛍光タンパク質/色素を融合してFRETするタイプ
+##### 2-2: ロドプシンC末に蛍光タンパク質/色素を融合してFRETするタイプ {:#2-2_ロドプシンC末に蛍光タンパク質色素を融合してFRETするタイプ}
 
 ロドプシンのC末端に蛍光たんぱく質をつけて励起。電位依存的な構造変化が起こって、蛍光たんぱく質がロドプシンに近づいた時にFRETが起こり、暗くなる。つまりロドプシンが電位センサーかつFRETアクセプターとして働く。ロドプシンより励起に必要なレーザー強度が少なくて済み（1/50~1/100程度）、ロドプシン単体のものほどではないがキネティクスが速い（ASAP系よりも速い）。
 
@@ -168,12 +170,12 @@ Yuste達が[side-by-sideで比較した論文](https://www.sciencedirect.com/sci
 [モノマーで明るいの取ってきたらNature Methods](https://www.nature.com/articles/s41592-023-01809-y)
 [Yuste, PSDにくっつける](https://www.science.org/doi/10.1126/science.abg0501)
 
-顕微鏡パート
+### 顕微鏡パート {:#顕微鏡パート}
 
 Jerry Chenの[CRACK](https://doi.org/10.1126%2Fscience.abl5981)。と[それを読んだNR回](/2021/03/24/4-what-is-cell-type-transcriptome-meets-neurophysiology/)。
 [Elly Nedivi](https://nedivilab.mit.edu/), [Peter So](https://web.mit.edu/solab/)との[共著の仕事](https://doi.org/10.1016/j.neuron.2012.02.030)。抑制性シナプスのクラスタリングを見たもの。
 広域顕微鏡開発で使われたTemporal Multiplexing
-単純な仕組みとはいえ、&lt;10nsの時間解像度でシグナルを処理するFPGAの設計は結構トリッキーらしい([Kaspar](https://alleninstitute.org/person/kaspar-podgorski/)談)。
+単純な仕組みとはいえ、<10nsの時間解像度でシグナルを処理するFPGAの設計は結構トリッキーらしい([Kaspar](https://alleninstitute.org/person/kaspar-podgorski/)談)。
 2x
 
 [Jerry Chen, Fabian Voigt, Helmchenの広域顕微鏡](https://doi.org/10.7554/eLife.14679)
@@ -184,7 +186,7 @@ Spencer Smithの[Trepan2p](https://doi.org/10.1038%2Fnbt.3594)
 [Chen, Spencerの広域顕微鏡](https://doi.org/10.1038/s41467-021-26737-3)
 Spencerの[Diesel2p](https://doi.org/10.1038/s41467-021-26736-4)
 
-[](https://doi.org/10.1038/s41467-021-26736-4)Spatial Multiplexingはそれこそ[Peter Soが先駆け](https://opg.optica.org/oe/abstract.cfm?uri=OE-15-18-11658)GFPの蛍光が2~3nsなので8nsのtemporal delayではcross-talkないのでは...と言っていますが、これは光子数が1/eになる時間なので、e^3~=20から、ざっくり全蛍光の5~10%くらいは漏れ込んでもおかしくないことになります。
+Spatial Multiplexingはそれこそ[Peter Soが先駆け](https://opg.optica.org/oe/abstract.cfm?uri=OE-15-18-11658)GFPの蛍光が2~3nsなので8nsのtemporal delayではcross-talkないのでは...と言っていますが、これは光子数が1/eになる時間なので、e^3~=20から、ざっくり全蛍光の5~10%くらいは漏れ込んでもおかしくないことになります。
 他
 
 [2p RAM](https://elifesciences.org/articles/14472)
@@ -195,7 +197,7 @@ Fixed wavelength の femtosecond laser ([Alcore 920](https://spark-lasers.com/pr
 [Mai Tai の Deep See](https://www.spectra-physics.com/en/f/mai-tai-deepsee-ultrafast-laser)
 [Coherentの可変波長レーザー](https://www.coherent.com/lasers/ultrashort-pulse)
 
-Denoisingパート
+### Denoisingパート {:#Denoisingパート}
 
 Self-supervisingの説明を簡略化のために[DeepCAD](https://www.nature.com/articles/s41592-021-01225-0)を例に用いて行いましたが、DeepVIDではspatialなinterpolationも行われています。ターゲットにするフレームの10%(この値はハイパーパラメタサーチの結果empiricalに決めている)をblindにしておいて、L2の計算をこのblind pixelsのみに対して行うことで、spatialな情報も利用するようになると考えられます。Shot-noiseはtempora/spatialともに独立なノイズになりますが、signalはspatialにもlocal correlationが高いことが多いので、ノイズだけが主に消えることになると考えられます。
 
