@@ -1037,12 +1037,6 @@ h3 {
   padding: 22px 22px 22px 44px;
 }
 
-.episode-content--plain-lists ul {
-  background: transparent;
-  border: 0;
-  padding: 0 0 0 1.5em;
-}
-
 .episode-content li + li {
   margin-top: 10px;
 }

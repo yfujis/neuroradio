@@ -1,6 +1,5 @@
 ---
 layout: episode
-plain_note_lists: true
 title: "#57 Voltage imaging: a “holy grail” of neuroscience"
 episode_number: "57"
 date: 2023-05-23
@@ -161,20 +160,9 @@ Jerry Chenの[CRACK](https://doi.org/10.1126%2Fscience.abl5981)。と[それを�
 [Elly Nedivi](https://nedivilab.mit.edu/), [Peter So](https://web.mit.edu/solab/)との[共著の仕事](https://doi.org/10.1016/j.neuron.2012.02.030)。抑制性シナプスのクラスタリングを見たもの。
 広域顕微鏡開発で使われたTemporal Multiplexing
 単純な仕組みとはいえ、<10nsの時間解像度でシグナルを処理するFPGAの設計は結構トリッキーらしい([Kaspar](https://alleninstitute.org/person/kaspar-podgorski/)談)。
-
-#### 2x
-
-[Jerry Chen, Fabian Voigt, Helmchenの広域顕微鏡](https://doi.org/10.7554/eLife.14679)
-Spencer Smithの[Trepan2p](https://doi.org/10.1038%2Fnbt.3594)
-
-#### 4x
-
-[Chen, Spencerの広域顕微鏡](https://doi.org/10.1038/s41467-021-26737-3)
-Spencerの[Diesel2p](https://doi.org/10.1038/s41467-021-26736-4)
+2x — [Jerry Chen, Fabian Voigt, Helmchenの広域顕微鏡](https://doi.org/10.7554/eLife.14679)、Spencer Smithの[Trepan2p](https://doi.org/10.1038%2Fnbt.3594)
+4x — [Chen, Spencerの広域顕微鏡](https://doi.org/10.1038/s41467-021-26737-3)、Spencerの[Diesel2p](https://doi.org/10.1038/s41467-021-26736-4)
 Spatial Multiplexingはそれこそ[Peter Soが先駆け](https://opg.optica.org/oe/abstract.cfm?uri=OE-15-18-11658)GFPの蛍光が2~3nsなので8nsのtemporal delayではcross-talkないのでは...と言っていますが、これは光子数が1/eになる時間なので、e^3~=20から、ざっくり全蛍光の5~10%くらいは漏れ込んでもおかしくないことになります。
-
-#### 他
-
 [2p RAM](https://elifesciences.org/articles/14472)
 Kasper の[トモグラフィー](https://www.nature.com/articles/s41592-019-0493-9)
 [Na Ji](https://www.jilab.net) の[ミラー](https://www.nature.com/articles/s41592-020-0762-7)
