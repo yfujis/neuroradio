@@ -15,7 +15,7 @@ layout: default
     <div class="platform-links">
       <a class="platform" href="https://open.spotify.com/episode/{{ spotify_id }}">Spotify で聴く</a>
       {% if page.apple_podcast %}
-      <a class="platform" href="{{ page.apple_podcast }}">Apple Podcasts で聴く</a>
+      <a class="platform" href="{{ page.apple_podcast | replace: 'https://embed.podcasts.apple.com/', 'https://podcasts.apple.com/' | escape }}">Apple Podcasts で聴く</a>
       {% endif %}
     </div>
     <div data-pagefind-ignore>{% include share_buttons.html %}</div>
