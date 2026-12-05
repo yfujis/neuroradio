@@ -271,15 +271,17 @@ h3 {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: minmax(240px, 360px) minmax(0, 1fr);
   overflow: hidden;
 }
 
-.about-art {
-  grid-area: artwork;
+.latest-art {
+  align-self: center;
+  background: var(--panel);
 }
 
-.about-art img {
-  border-radius: var(--radius);
+.latest-art img {
   display: block;
   height: auto;
   width: 100%;
@@ -332,7 +334,8 @@ h3 {
   border-bottom: 7px solid transparent;
 }
 
-.subscribe-section {
+.subscribe-section,
+.about-section {
   border-top: 1px solid var(--line);
   display: grid;
   grid-template-columns: .85fr 1.15fr;
@@ -340,7 +343,7 @@ h3 {
 }
 
 .subscribe-section p,
-.about-grid p:not(.eyebrow),
+.about-grid p,
 .site-footer p {
   color: var(--muted);
 }
@@ -365,38 +368,8 @@ h3 {
   transform: none;
 }
 
-.about-section {
-  display: grid;
-  grid-template-columns: 176px minmax(0, 1fr);
-  grid-template-areas: "artwork heading" "artwork copy";
-  align-items: start;
-  gap: 12px 28px;
-  padding-top: 40px;
-  padding-bottom: 0;
-}
-
-.about-heading {
-  grid-area: heading;
-}
-
-.about-heading h1 {
-  font-family: inherit;
-  font-size: clamp(1.25rem, 2.5vw, 2rem);
-  line-height: 1.4;
-  margin: 0;
-}
-
 .about-grid {
-  grid-area: copy;
-  max-width: 68ch;
-}
-
-.about-grid p {
-  margin: 0 0 8px;
-}
-
-.about-grid p:last-child {
-  margin-bottom: 0;
+  max-width: 820px;
 }
 
 .episode-card {
@@ -1350,7 +1323,8 @@ h3 {
   }
 
   .hero,
-  .subscribe-section {
+  .subscribe-section,
+  .about-section {
     grid-template-columns: 1fr;
   }
 
@@ -1374,11 +1348,8 @@ h3 {
     grid-template-columns: 1fr;
   }
 
-  .about-section {
-    grid-template-columns: 88px minmax(0, 1fr);
-    grid-template-areas: "artwork heading" "copy copy";
-    align-items: center;
-    gap: 16px;
+  .latest-card {
+    grid-template-columns: 1fr;
   }
 
   .episode-player-card img {
@@ -1405,6 +1376,7 @@ h3 {
 
   .hero,
   .subscribe-section,
+  .about-section,
   .episodes-section {
     padding-top: 48px;
     padding-bottom: 48px;
