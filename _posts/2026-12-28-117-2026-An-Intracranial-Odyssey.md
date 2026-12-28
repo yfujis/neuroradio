@@ -5,6 +5,7 @@ episode_number: "117"
 date: 2026-12-28
 permalink: /2026/12/28/117-2026-An-Intracranial-Odyssey/
 spotify: "https://open.spotify.com/embed/episode/6WRV3FwQQzBbmTUv6B0XoZ?utm_source=generator"
+apple_podcast: "https://embed.podcasts.apple.com/jp/podcast/117-2026-an-intracranial-odyssey/id1556937028?i=1000809730856"
 guests: ["加藤郁佳"]
 performers: ["ゲスト", "萩", "藤"]
 topics: ["ゲスト回", "再登場", "キャリア", "ポッドキャスト", "ヒト", "頭蓋内記録", "DBS", "神経修飾物質", "強化学習", "精神医学", "認知科学", "LLM", "計算神経科学"]

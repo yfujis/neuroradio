@@ -423,8 +423,10 @@ def title_matches(title: str, number: str) -> bool:
 
 
 def fetch_apple(number: str) -> str:
+    # 同じ URL だと Apple 側のキャッシュで古い一覧が返るので、毎回違う値を付ける
     data = json.loads(fetch(f"https://itunes.apple.com/lookup?id={APPLE_PODCAST_ID}"
-                            f"&entity=podcastEpisode&limit=200&country=jp"))
+                            f"&entity=podcastEpisode&limit=200&country=jp"
+                            f"&_={int(dt.datetime.now().timestamp())}"))
     for r in data.get("results", []):
         if r.get("wrapperType") == "podcastEpisode" and title_matches(r.get("trackName", ""), number):
             path = urlparse(r["trackViewUrl"]).path  # /us/podcast/<slug>/id1556937028
