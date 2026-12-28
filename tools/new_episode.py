@@ -449,6 +449,12 @@ def fetch_spotify(number: str) -> str:
                               page[m.end(): m.end() + 4000])[:1]:
             if sid not in candidates:
                 candidates.append(sid)
+    # RSS のリンクが open.spotify.com のエピソードページに転送される場合は、
+    # og:url / canonical にエピソード ID が入っている
+    for sid in re.findall(r'<(?:meta|link)\b[^>]*(?:property="og:url"|rel="canonical")[^>]*'
+                          r'open\.spotify\.com/episode/([A-Za-z0-9]{22})', page):
+        if sid not in candidates:
+            candidates.append(sid)
     for sid in candidates:  # 念のため Spotify 側のタイトルで確認する
         info = json.loads(fetch("https://open.spotify.com/oembed?url="
                                 + quote(f"https://open.spotify.com/episode/{sid}", safe="")))
