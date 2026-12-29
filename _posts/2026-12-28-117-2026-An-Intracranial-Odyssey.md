@@ -13,7 +13,7 @@ summary: "東京科学大学の加藤郁佳さん(<a href='https://x.com/kayauto
 ---
 
 Show Notes:
-お便り募集中。特典音源送付希望の方は[フォーム](https://docs.google.com/forms/d/1jK0VRj9MQI-J9LcQpF7JLNHqydGpy78qgjvltb9ll3c/viewform?edit_requested=true#response=ACYDBNggxH4mQQPbJG-8zx6wbL4X_ZXb2NYtP9-X2GapGMMtngWpTuxfzspnpgKO6mqw3IA)から、完全匿名希望の方は、[マシュマロ](https://marshmallow-qa.com/neuroradio_?t=YMGNtO&utm_medium=url_text&utm_source=promotion)からどうぞ。
+お便り募集中。特典音源送付希望の方は[フォーム](https://forms.gle/QNq5L6p39uNigx3H6)から、完全匿名希望の方は、[マシュマロ](https://marshmallow-qa.com/neuroradio_?t=YMGNtO&utm_medium=url_text&utm_source=promotion)からどうぞ。
 加藤 郁佳さん([researchmap](https://researchmap.jp/ayaka-kato), [X](https://x.com/kayautoka), NR出演回: [#16](https://neuroradio.tokyo/2021/06/28/16-mechanistic-vs-population-codes-inter-show-interaction-with-ayaka-kato/))
 [森田賢治先生](https://www.p.u-tokyo.ac.jp/~morita/index.html)（successor representation で依存症をモデル化した共著論文: [Shimomura, Kato & Morita, 2021](https://doi.org/10.1111/ejn.15227)）
 行動依存の計算論モデルのレビュー: [Kato et al., 2023](https://doi.org/10.1016/j.addbeh.2022.107595)
