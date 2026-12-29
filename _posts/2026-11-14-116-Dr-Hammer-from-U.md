@@ -13,7 +13,7 @@ summary: "韓国の蔚山科学技術院（UNIST）の長濱健一郎さん(<a h
 ---
 
 Show Notes:
-お便り募集中。特典音源送付希望の方は[フォーム](https://docs.google.com/forms/d/1jK0VRj9MQI-J9LcQpF7JLNHqydGpy78qgjvltb9ll3c/viewform?edit_requested=true#response=ACYDBNggxH4mQQPbJG-8zx6wbL4X_ZXb2NYtP9-X2GapGMMtngWpTuxfzspnpgKO6mqw3IA)から、完全匿名希望の方は、[マシュマロ](https://marshmallow-qa.com/neuroradio_?t=YMGNtO&utm_medium=url_text&utm_source=promotion)からどうぞ。
+お便り募集中。特典音源送付希望の方は[フォーム](https://forms.gle/QNq5L6p39uNigx3H6)から、完全匿名希望の方は、[マシュマロ](https://marshmallow-qa.com/neuroradio_?t=YMGNtO&utm_medium=url_text&utm_source=promotion)からどうぞ。
 長濱 健一郎さん([Lab HP](https://sites.google.com/view/nagahama-neuro-lab-unist), [X](https://x.com/k_hammer_1001), [Bluesky](https://bsky.app/profile/k-hammer.bsky.social))
 長濱さん過去NR出演回: [#51](https://neuroradio.tokyo/2023/01/17/51-a-precise-tagging-of-active-neurons/), [#96](https://neuroradio.tokyo/2025/09/16/96-crash-landing-on-u/)
 [蔚山科学技術院(UNIST)](https://www.unist.ac.kr/)
